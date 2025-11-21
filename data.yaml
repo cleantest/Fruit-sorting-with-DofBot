@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 6
+names: ['apple', 'banana', 'orange', 'rotten-banana', 'rotten-orange', 'rotten_apple']
+
+roboflow:
+  workspace: officeitems-detection
+  project: new_dataset-8-loeu7
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/officeitems-detection/new_dataset-8-loeu7/dataset/2
