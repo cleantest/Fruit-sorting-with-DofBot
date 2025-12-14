@@ -3,11 +3,13 @@
 This project covers a small GUI application that captures camera frames, runs YOLO detection and uses an Arm controller function on a Dofbot, to sort detected fruits.
 
 **Quick Start**
- - Clone the repo, git clone 
+ - Clone the repo,
+  ```bash
+  git clone https://github.com/cleantest/Fruit-sorting-with-DofBot
+  ```
+
 - Ensure `sort.pt` is in the same folder as fruitsorter.py
 - Ensure the dofbot(arm) is connected and accessible.
-- From the project directory run:
-
 
 **Requirements**
 
